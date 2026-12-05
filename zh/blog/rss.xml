@@ -4,7 +4,7 @@
         <title>Casnode · Open-source forum with the look of Discourse, built with Go and Next.js Blog</title>
         <link>https://casnode.org/zh/blog</link>
         <description>Casnode · Open-source forum with the look of Discourse, built with Go and Next.js Blog</description>
-        <lastBuildDate>Sat, 05 Dec 2026 04:36:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 04:49:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh</language>
@@ -12,7 +12,7 @@
             <title><![CDATA[欢迎使用]]></title>
             <link>https://casnode.org/zh/blog/欢迎</link>
             <guid>https://casnode.org/zh/blog/欢迎</guid>
-            <pubDate>Sat, 05 Dec 2026 04:36:51 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 04:49:54 GMT</pubDate>
             <description><![CDATA[欢迎使用 Casnode 网站 ！]]></description>
             <content:encoded><![CDATA[<p>欢迎使用 Casnode 网站 ！</p><p>您可以在这里找到技术文档和 Casnode API！</p>]]></content:encoded>
             <category>casnode</category>
